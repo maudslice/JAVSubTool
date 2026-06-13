@@ -1,6 +1,6 @@
 # JAVSubTool — JAV 字幕修复工具箱
 
-集成 [JASNA](https://github.com/rafaelbraz/jasna) 视频修复 + [Faster-Whisper (海南鸡)](https://github.com/TransWithAI/Faster-Whisper-TransWithAI-ChickenRice) 字幕生成，一站式完成 JAV 视频处理工作流。
+集成 [JASNA](https://github.com/Kruk2/jasna) 视频修复 + [Faster-Whisper (海南鸡)](https://github.com/TransWithAI/Faster-Whisper-TransWithAI-ChickenRice) 字幕生成，一站式完成 JAV 视频处理工作流。
 
 ## 功能
 
@@ -116,7 +116,7 @@ uv run pyinstaller --noconfirm --clean jav-sub-tool.spec
 
 ## 致谢
 
-- [JASNA](https://github.com/rafaelbraz/jasna) — JAV 马赛克修复引擎
+- [JASNA](https://github.com/Kruk2/jasna) — JAV 马赛克修复引擎
 - [Faster-Whisper-TransWithAI-ChickenRice](https://github.com/TransWithAI/Faster-Whisper-TransWithAI-ChickenRice) — Whisper 字幕生成（海南鸡版）
 
 ## 许可
