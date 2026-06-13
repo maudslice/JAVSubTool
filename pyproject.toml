@@ -1,0 +1,23 @@
+[project]
+name = "jav-sub-tool"
+version = "0.2.0"
+description = "JAV 字幕修复工具箱 — 集成 JASNA 视频修复 + Whisper 字幕生成"
+readme = "README.md"
+authors = [
+    { name = "maudslice", email = "maudslice@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pyside6>=6.7",
+    "pywinpty>=3.0.3",
+]
+
+[dependency-groups]
+build = ["pyinstaller>=6.10"]
+
+[project.scripts]
+jav-sub-tool = "jav_sub_tool:main"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
